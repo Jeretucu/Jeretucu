@@ -1,3 +1,4 @@
+<!-- google-site-verification: KpowIvTcUQ_4rD1KyTicfH5W8SBWbc2WzNBUIQcdgp4 -->
 # Hi, I'm Jere 👋
 
 I'm an Oracle Siebel CRM developer based in Argentina 🇦🇷, passionate about integrating legacy enterprise systems with modern AI tooling.
